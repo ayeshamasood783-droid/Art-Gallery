@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | Art Sphere</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #0e0e0e;
+            background-image: url("{{ url_for('static', filename='images/art_about1.jpg') }}");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #e8e8e8;
+        }
+
+        .container {
+            min-height: 100vh;
+            padding: 40px 60px;
+            border: 3px solid rgb(29, 28, 28);
+            background-color: rgba(0,0,0,0.6);
+        }
+
+        /* Header */
+        .header h1 {
+            font-weight: 800;
+            letter-spacing: 2px;
+            color: rgb(207, 102, 27);
+        }
+
+        /* Main layout */
+        .main {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 80px;
+            flex-wrap: wrap;
+        }
+
+        /* Left section */
+        .left h2 {
+            font-size: 64px;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        .left button {
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: transparent;
+            border: 2px solid #fff;
+            font-size: 16px;
+            cursor: pointer;
+            color: #e8e8e8;
+        }
+
+        /* Right section */
+        .right {
+            font-size: 18px;
+            max-width: 400px;
+        }
+
+        .right .email {
+            text-decoration: underline;
+        }
+
+        .right a {
+            color: rgb(67, 67, 241);
+            text-decoration: none;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 80px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .footer a {
+            text-decoration: none;
+            color: #e8e8e8;
+            margin: 0 8px;
+        }
+
+        .footer a:hover {
+            color: rgb(207, 102, 27);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+        <h1>ART SPHERE</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <!-- Left Section -->
+        <section class="left">
+            <h2>Make Your<br>Mark</h2>
+            <button>Work With Us</button>
+        </section>
+
+        <!-- Right Section -->
+        <section class="right">
+            <p class="email">ayeshamasood@gmail.com</p>
+            <p><a href="tel:123456897">(123) 456-897</a></p>
+
+            <br>
+
+            <p class="email">madeeha.t.1.7@gmail.com</p>
+            <p><a href="tel:123654797">(123) 654-797</a></p>
+
+            <br>
+
+            <p>
+                University of Engineering and<br>
+                Technology, Lahore
+            </p>
+
+            <br>
+
+            <a href="https://www.linkedin.com/in/ayesha-masood-905b2037a" target="_blank">
+                Go to LinkedIn
+            </a>
+            <br>
+            <a href="https://www.facebook.com/share/17nmzoFC5u/" target="_blank">
+                Go to Facebook
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer / Navigation -->
+    <footer class="footer">
+        <a href="{{ url_for('index') }}">Home</a> |
+        <a href="{{ url_for('gallery') }}">Gallery</a> |
+        <a href="{{ url_for('contact') }}">Contact</a> |
+        <a href="{{ url_for('about') }}">About</a>
+    </footer>
+
+</div>
+
+</body>
+</html>
